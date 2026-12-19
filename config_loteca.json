@@ -1,0 +1,15 @@
+{
+  "UrlCaixa": "https://servicebus2.caixa.gov.br/portaldeloterias/api/loteca",
+  "UrlLotoLoto": "https://www.lotoloto.com.br/sorteios/loteca",
+  "UrlGitHub": "https://raw.githubusercontent.com/maickon/free-apiloterias/refs/heads/master/database/loteca/_todos.json",
+  "JsonKeyNumero": "numero",
+  "JsonKeyData": "dataApuracao",
+  "JsonKeyListaRisultati": "listaResultadoEquipeEsportiva",
+  "JsonKeySequenziale": "nuSequencial",
+  "JsonKeyGol1": "nuGolEquipeUm",
+  "JsonKeyGol2": "nuGolEquipeDois",
+  "RegexLotoNumero": "<h3[^>]*>\\s*Concurso\\s+(\\d+)\\s*</h3>",
+  "DelimitatoreFineBlocco": "class=\"resultado",
+  "RegexLotoData": "<div[^>]*class=\"data\"[^>]*>\\s*(\\d{2}/\\d{2}/\\d{4})\\s*</div>",
+  "RegexLotoPlacar": "<div[^>]*class=\"placar\"[^>]*>\\s*(\\d+)\\s*</div>"
+}
